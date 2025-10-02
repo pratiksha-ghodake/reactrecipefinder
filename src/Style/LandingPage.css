@@ -1,0 +1,8 @@
+.full-page-image {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover; /* Ensures the image covers the page without distortion */
+    position: absolute;
+    top: 0;
+    left: 0;
+}
